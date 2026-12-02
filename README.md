@@ -1,2 +1,1 @@
-Dự án tạo ra nhằm mục đích vui chơi giải trí ngày tết
-không thương mại, không cờ bạc, không mục đích trục lợi
+website tạo với mục đích vui chơi ngày tết, không cổ súy cờ bạc cá độ với mọi hình thứ
